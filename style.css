@@ -1,0 +1,72 @@
+body{
+    background-color: blueviolet;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.telephone{
+    background-color: black;
+    width: 400px;
+    height: 700px;
+    padding: 5px;
+    background-image: url(IMG1.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 35px ;
+    box-shadow: 7px 7px 15px black;
+    z-index: 100px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 10);
+}
+.rectangle{
+    width: 150px;
+    height: 35px;
+    background-color: black;
+    border-radius: 20px;
+    margin-left: 130px;
+    position: absolute;
+    top: 0;
+    margin-top: 9px;
+}
+.Orange{
+    color: aliceblue;
+    position: absolute;
+    top: 0;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+span{
+    color: aliceblue;
+}
+.DATE{
+    margin-top: 0px;
+    position: absolute;
+    top: 100px;
+    font-size: 25px;
+    margin-left: 50px;
+    font-family: 'Times New Roman', Times, serif;
+}
+h1{
+    position: absolute;
+    top: 30px;
+    margin-left: 60px;
+    font-size: 120px;
+    color: antiquewhite;
+}
+.icone{
+    margin-left: 300px;
+    font-size: 20px;
+    color: aliceblue;
+}
+.camera{
+margin-top: 150%;
+ font-size: 40px;
+ margin-left: 15px;
+}
+.torche{
+ margin-left: 85%;
+ font-size: 40px;
+ margin-top: -40px;
+}
+i{
+    color: aliceblue;
+}
